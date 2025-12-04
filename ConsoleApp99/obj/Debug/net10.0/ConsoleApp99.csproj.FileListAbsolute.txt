@@ -1,0 +1,14 @@
+C:\Users\IVAN_AWP\Documents\Нова папка (3)\ConsoleApp99\bin\Debug\net10.0\ConsoleApp99.exe
+C:\Users\IVAN_AWP\Documents\Нова папка (3)\ConsoleApp99\bin\Debug\net10.0\ConsoleApp99.deps.json
+C:\Users\IVAN_AWP\Documents\Нова папка (3)\ConsoleApp99\bin\Debug\net10.0\ConsoleApp99.runtimeconfig.json
+C:\Users\IVAN_AWP\Documents\Нова папка (3)\ConsoleApp99\bin\Debug\net10.0\ConsoleApp99.dll
+C:\Users\IVAN_AWP\Documents\Нова папка (3)\ConsoleApp99\bin\Debug\net10.0\ConsoleApp99.pdb
+C:\Users\IVAN_AWP\Documents\Нова папка (3)\ConsoleApp99\obj\Debug\net10.0\ConsoleApp99.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IVAN_AWP\Documents\Нова папка (3)\ConsoleApp99\obj\Debug\net10.0\ConsoleApp99.AssemblyInfoInputs.cache
+C:\Users\IVAN_AWP\Documents\Нова папка (3)\ConsoleApp99\obj\Debug\net10.0\ConsoleApp99.AssemblyInfo.cs
+C:\Users\IVAN_AWP\Documents\Нова папка (3)\ConsoleApp99\obj\Debug\net10.0\ConsoleApp99.csproj.CoreCompileInputs.cache
+C:\Users\IVAN_AWP\Documents\Нова папка (3)\ConsoleApp99\obj\Debug\net10.0\ConsoleApp99.dll
+C:\Users\IVAN_AWP\Documents\Нова папка (3)\ConsoleApp99\obj\Debug\net10.0\refint\ConsoleApp99.dll
+C:\Users\IVAN_AWP\Documents\Нова папка (3)\ConsoleApp99\obj\Debug\net10.0\ConsoleApp99.pdb
+C:\Users\IVAN_AWP\Documents\Нова папка (3)\ConsoleApp99\obj\Debug\net10.0\ConsoleApp99.genruntimeconfig.cache
+C:\Users\IVAN_AWP\Documents\Нова папка (3)\ConsoleApp99\obj\Debug\net10.0\ref\ConsoleApp99.dll
